@@ -1,0 +1,41 @@
+partner_id,partner_name,sector,region,status,target_orders,completed_orders,revenue_bdt,achievement_pct
+1,Corporate House 01,RMG,Dhaka North,Delayed,151,136,340000,90.1
+2,Corporate House 02,Healthcare,Dhaka South,Completed,195,195,487500,100.0
+3,Corporate House 03,Telecom,Dhaka South,Completed,103,103,257500,100.0
+4,Corporate House 04,Healthcare,Dhaka South,In Progress,193,50,125000,25.9
+5,Corporate House 05,Healthcare,Dhaka North,Completed,122,122,305000,100.0
+6,Corporate House 06,Banking,Dhaka South,Delayed,114,151,377500,132.5
+7,Corporate House 07,Telecom,Dhaka North,Completed,142,142,355000,100.0
+8,Corporate House 08,Telecom,Dhaka South,Not Started,128,0,0,0.0
+9,Corporate House 09,Telecom,Chattogram,Delayed,135,159,397500,117.8
+10,Corporate House 10,Healthcare,Chattogram,Completed,112,112,280000,100.0
+11,Corporate House 11,RMG,Dhaka North,Completed,131,131,327500,100.0
+12,Corporate House 12,Telecom,Chattogram,Delayed,170,112,280000,65.9
+13,Corporate House 13,Healthcare,Chattogram,In Progress,158,61,152500,38.6
+14,Corporate House 14,Banking,Dhaka South,In Progress,185,185,462500,100.0
+15,Corporate House 15,RMG,Dhaka North,Delayed,127,51,127500,40.2
+16,Corporate House 16,Banking,Dhaka South,Completed,165,165,412500,100.0
+17,Corporate House 17,RMG,Dhaka South,Completed,141,141,352500,100.0
+18,Corporate House 18,Healthcare,Dhaka South,Completed,144,144,360000,100.0
+19,Corporate House 19,IT,Dhaka South,Delayed,161,130,325000,80.7
+20,Corporate House 20,RMG,Dhaka South,In Progress,156,112,280000,71.8
+21,Corporate House 21,Banking,Dhaka South,Completed,105,105,262500,100.0
+22,Corporate House 22,Healthcare,Dhaka South,Completed,127,127,317500,100.0
+23,Corporate House 23,RMG,Dhaka North,Completed,127,127,317500,100.0
+24,Corporate House 24,IT,Chattogram,Completed,143,143,357500,100.0
+25,Corporate House 25,IT,Dhaka South,In Progress,183,186,465000,101.6
+26,Corporate House 26,Telecom,Dhaka South,In Progress,129,112,280000,86.8
+27,Corporate House 27,Telecom,Dhaka South,Delayed,161,1,2500,0.6
+28,Corporate House 28,Banking,Dhaka South,In Progress,174,129,322500,74.1
+29,Corporate House 29,RMG,Dhaka South,Completed,191,191,477500,100.0
+30,Corporate House 30,RMG,Dhaka South,In Progress,188,86,215000,45.7
+31,Corporate House 31,Telecom,Chattogram,Delayed,161,128,320000,79.5
+32,Corporate House 32,RMG,Chattogram,In Progress,196,146,365000,74.5
+33,Corporate House 33,RMG,Dhaka South,Delayed,100,125,312500,125.0
+34,Corporate House 34,IT,Chattogram,In Progress,126,129,322500,102.4
+35,Corporate House 35,Telecom,Dhaka North,In Progress,161,52,130000,32.3
+36,Corporate House 36,Healthcare,Dhaka South,Completed,176,176,440000,100.0
+37,Corporate House 37,Telecom,Dhaka North,Completed,102,102,255000,100.0
+38,Corporate House 38,Healthcare,Dhaka North,Completed,169,169,422500,100.0
+39,Corporate House 39,IT,Dhaka South,Completed,171,171,427500,100.0
+40,Corporate House 40,Banking,Chattogram,In Progress,126,67,167500,53.2
